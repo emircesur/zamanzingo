@@ -118,14 +118,20 @@ body {
   font-size: 1.4rem;
   font-weight: 700;
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, var(--accent), #a78bfa);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--text);
 }
 .logo-accent {
-  font-weight: 400;
-  opacity: 0.85;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.github-link {
+  color: var(--text-2);
+  text-decoration: none;
+}
+.github-link:hover {
+  color: var(--accent);
+  background: var(--accent-glow);
 }
 
 .top-nav {
